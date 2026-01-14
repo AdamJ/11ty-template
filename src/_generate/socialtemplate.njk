@@ -1,0 +1,49 @@
+---
+permalink: ./social/template.html
+permalinkBypassOutputDir: true
+eleventyExcludeFromCollections: true
+---
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> {%- set pageTitle %}
+    {% if title %}
+      {{ title }} |
+    {% endif %}
+    {{ meta.siteName }}{% endset -%}
+    {%- set pageDescription %}
+    {% if description %}
+      {{ description }}
+    {% else %}
+      {{ meta.siteDescription }}
+    {% endif %}
+    {% endset -%}
+    {%- set pageSocialImg %}{{ meta.url }}/previews/{% if title %}
+      {{ title | slug }}{% else %}home{% endif %}.png{% endset -%} <meta name="keywords" content="@{{ meta.siteMeta }}"/>
+    <title>{{ pageTitle }}</title>
+    <meta name="description" content="{{ pageDescription }}"/>
+    <meta name="generator" content="Eleventy">
+    <meta property="og:title" content="{{ meta.siteName }}"/>
+    <meta property="og:url" content="{{ meta.url }}"/>
+    <meta property="og:description" content="{{ pageDescription }}">
+    <meta property="og:site_name" content="{{ meta.siteName }}">
+    <meta property="og:type" content="website">
+    <style>
+      {% raw %}
+        {{style}}
+      {% endraw %}
+    </style>
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>{{ title }}</h1>
+        <p>
+          <em>Published on</em>&nbsp;&nbsp;<strong>{{ meta.siteName }}</strong>
+        </p>
+      </div>
+    </header>
+  </body>
+</html>

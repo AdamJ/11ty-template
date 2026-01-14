@@ -1,0 +1,63 @@
+/**
+ ** Copyright 2008-2026 Adam J. Jolicoeur
+ ** https://www.adamjolicoeur.com
+**/
+
+@use "./variables";
+@use "./spacing";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Focus visible styles for keyboard navigation */
+*:focus-visible {
+  outline: 1px solid #050505;
+  outline-offset: 2px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Styles for users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .animated-element {
+    animation: none;
+    /* Disable animations */
+    transition: none;
+    /* Disable transitions */
+
+    /* You can also provide alternative, less motion-intensive styles here */
+
+    /* For example, for a hover effect, you might change opacity instead of scaling */
+    opacity: 1;
+    /* Ensure element is visible if animation was for visibility */
+  }
+
+  /* You can also target specific elements or properties */
+  body {
+    scroll-behavior: auto;
+    /* Disable smooth scrolling if enabled */
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.display-none,
+.d-none {
+  display: none !important;
+}

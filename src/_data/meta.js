@@ -1,0 +1,23 @@
+module.exports = {
+  env: process.env.ELEVENTY_ENV,
+  url: process.env.URL || "http://localhost:8080",
+  siteName: "",
+  siteDescription: "",
+  siteURL: "",
+  authorName: "",
+  siteMeta: "",
+  packageVersion: "",
+  blueskyUsername: "",
+  blueskyTitle: "",
+  blueskyDescription: "",
+  githubURL: "",
+  githubUsername: "",
+  githubDescription: "",
+  linkedinURL: "",
+  linkedinDescription: "",
+  devtoURL: "",
+  mastodonUsername: "",
+  codepenURL: "",
+  figmaURL: "",
+  blogURL: ""
+};
