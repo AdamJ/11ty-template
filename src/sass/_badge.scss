@@ -1,0 +1,28 @@
+/* Badge */
+.badge {
+  display: inline-block;
+  padding: var(--space-xs, 0.25rem) var(--space-sm, 0.75rem);
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: #1a5367;
+  color: #f7f7f7;
+  border: 2px solid #1a5367;
+  border-radius: 20px;
+}
+
+.badge-accent {
+  background: #00b8fb;
+  color: #00222e;
+  border-color: #00b8fb;
+}
+
+.badge-outline {
+  background: transparent;
+  color: #1a5367;
+}
+.badges,
+.row-badges {
+  display: flex;
+  gap: var(--space-xs, 0.25rem);
+  flex-wrap: wrap;
+}

@@ -30,18 +30,14 @@
     <link rel="icon" type="image/png" size="192x192" href="{{ '/icon-192.png' | url }}">
     <link rel="icon" type="image/png" size="512x512" href="{{ '/icon-512.png' | url }}">
     <link rel="manifest" href="{{ '/manifest.json' | url }}">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Pirata+One&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
-      rel="stylesheet">
-    <link type="text/css" href="{{ '/css/prism.css' | url }}" rel="stylesheet"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
     <link type="text/css" href="{{ '/css/style.css' | url }}" rel="stylesheet"/>
     <meta name="og:title" content="{{ pageTitle }}"/>
     <meta name="og:description" content="{{ pageDescription }}"/>
-    <meta property="og:image" content="https://www.adamjolicoeur.com/assets/img/social_template.jpg"/>
+    <meta property="og:image" content="{{ meta.url }}/assets/img/social_template.jpg"/>
     <link rel="alternate" type="application/rss+xml" title="RSS Feed for {{ meta.siteName }}" href="/feed/"/>
-    <script src="https://kit.fontawesome.com/0ea2a7621c.js" crossorigin="anonymous"></script>
   </head>
   <a rel="me" href="https://mastodon.world/@adamjol" aria-hidden="true" class="display-none">Mastodon</a>
   <body>

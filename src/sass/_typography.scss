@@ -1,0 +1,56 @@
+@use "fonts";
+
+h1 {
+  @extend .open-sans-extrabold;
+  font-size: var(--font-size-h1);
+}
+
+h2 {
+  @extend .open-sans-bold;
+  font-size: var(--font-size-h2);
+}
+
+h3 {
+  @extend .open-sans-semibold;
+  font-size: var(--font-size-h3);
+}
+
+h4 {
+  @extend .open-sans-regular;
+  font-size: var(--font-size-h4);
+}
+
+h5 {
+  @extend .open-sans-regular;
+  font-size: var(--font-size-h5);
+}
+
+h6 {
+  @extend .open-sans-regular;
+  font-size: var(--font-size-h6);
+}
+
+p {
+  @extend .open-sans-regular;
+  font-size: var(--font-size-p);
+}
+
+a {
+  @extend .open-sans-semibold;
+  font-size: var(--font-size-p);
+}
+
+li {
+  @extend .open-sans-regular;
+  font-size: var(--font-size-p);
+}
+
+strong {
+  @extend .open-sans-bold;
+  font-size: var(--font-size-p);
+}
+
+em {
+  @extend .open-sans-italic;
+  font-size: var(--font-size-p);
+}

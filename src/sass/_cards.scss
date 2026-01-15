@@ -1,0 +1,40 @@
+/* Base card */
+.card {
+  background: #f7f7f7;
+  border: 6px solid #ddd;
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: 8px 8px 0 #ddd;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover,
+.card:focus-within {
+  transform: translateY(-5px);
+  box-shadow: 12px 12px 0 #ddd;
+}
+
+/* Card header */
+.card-header {
+  margin-bottom: var(--space-md, 1rem);
+  padding-bottom: var(--space-md, 1rem);
+  border-bottom: 2px solid #ddd;
+}
+
+/* Card body */
+.card-body {
+  margin-bottom: var(--space-md);
+}
+.card-body img {
+  object-fit: cover;
+  width: 100%;
+}
+
+.card-body:last-child {
+  margin-bottom: 0;
+}
+.card-footer {
+  margin-top: var(--space-md, 1rem);
+  padding-top: var(--space-md, 1rem);
+  border-top: 2px solid #ddd;
+}

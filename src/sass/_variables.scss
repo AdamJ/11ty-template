@@ -11,6 +11,23 @@
   --font-size-5xl: 3rem; // 48px
   --font-size-6xl: 4rem; // 64px
 
+  --font-size-h1: var(--font-size-6xl);
+  --font-size-h2: var(--font-size-5xl);
+  --font-size-h3: var(--font-size-4xl);
+  --font-size-h4: var(--font-size-3xl);
+  --font-size-h5: var(--font-size-2xl);
+  --font-size-h6: var(--font-size-xl);
+  --font-size-p: var(--font-size-md);
+
+  /* Spacing */
+  --space-xs: 0.25rem; // 4px
+  --space-sm: 0.5rem; // 8px
+  --space-md: 1rem; // 16px
+  --space-lg: 1.5rem; // 24px
+  --space-xl: 2rem; // 32px
+  --space-2xl: 3rem; // 48px
+  --space-3xl: 4rem; // 64px
+
   /* Colors */
   --white: #f0f0f0;
   --black: #010101;
