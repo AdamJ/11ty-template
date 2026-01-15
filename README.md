@@ -6,11 +6,11 @@ A template for 11ty that I use for my personal website.
 
 ## Installation
 
-Clone the repository and run `npm install`.
+Clone the repository and run `pnpm install`.
 
 ## Usage
 
-Run 'npm run dev' to start the development server. Run 'npm run build' to build the site.
+Run 'pnpm dev' to start the development server. Run 'pnpm build' to build the site.
 
 ## Browser Support
 
@@ -62,3 +62,7 @@ eleventyConfig.addPlugin(inclusiveLangPlugin, {
 The emoji read time plugin calculates the reading time of a post based on the number of emojis in the content.
 
 ## License
+
+Copyright (c) 2026 Adam J. Jolicoeur
+
+[MIT License](LICENSE.md)
