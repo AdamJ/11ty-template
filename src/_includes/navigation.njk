@@ -1,0 +1,8 @@
+<nav role="navigation" aria-label="Main navigation" class="main-nav" style="bottom: 0 !important;">
+  <ul>
+    <li><a href="{{ '/'|url }}"{% if page.url === '/' %} class="active"{% endif %} alt="Navigate to home page">Home</a></li>
+    <li><a href="{{ '/about/adam'|url }}"{% if page.url === '/about/adam/' %} class="active"{% endif %} alt="Navigate to about page">About</a></li>
+    <li><a href="{{ '/portfolio'|url }}"{% if 'portfolio' in page.url %} class="active"{% endif %} alt="Navigate to portfolio page">Portfolio</a></li>
+    <li><a href="{{ '/about/resume'|url }}"{% if 'resume' in page.url %} class="active"{% endif %} alt="Navigate to the resume page">Resume</a></li>
+  </ul>
+</nav>
